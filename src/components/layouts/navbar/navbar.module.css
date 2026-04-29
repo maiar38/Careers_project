@@ -1,0 +1,39 @@
+.navbar {
+    padding: 20px 40px;
+}
+
+.navlogo {
+    width: 150px;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+
+.links a:hover {
+    color: #01A84D;
+}
+
+.register {
+    border: none;
+    background: transparent;
+    color: #01A84D;
+    font-weight: 500;
+}
+
+.signup {
+   border: none;
+    background: transparent;
+    color: #01A84D;
+    font-weight: 500;
+}
+.register:hover,
+.signup:hover{
+    background-color: #01A84D;
+    color: white;
+    padding: 5px 5px;
+    border-radius: 8px;
+}
+
